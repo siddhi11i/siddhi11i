@@ -18,8 +18,7 @@
 
 ### ⚡ About Me
 - 🔭 Currently researching **Low-Resource Indic NLP & Graph Neural Networks** (IEEE I-SMAC 2026 published)
-- 💼 Incoming **Software Engineering Intern @ HSBC** (starting Jan 2027)
-- 🏆 Top 50 Finalist at **Smart India Hackathon 2026** & **GCI World 2026** Scholar (UTokyo)
+- 💼 Incoming **Software Engineering Intern @ HSBC**
 - 🌱 Exploring scalable backend pipelines, information retrieval, and parallel computing
 
 ---
@@ -64,20 +63,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddhi11i&theme=github-dark-blue&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddhi11i&theme=github_dark&hide_border=true" />
 </p>
-
-<!--
-**siddhi11i/siddhi11i** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
