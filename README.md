@@ -1,15 +1,15 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB6C1,50:FF69B4,100:C71585&height=180&section=header&text=hey%20there%2C%20i'm%20siddhi%20%E2%9C%A8&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=coding%2C%20researching%20%26%20building%20cool%20things%20on%20the%20internet&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB6C1,50:FF69B4,100:C71585&height=180&section=header&text=hey%20there%2C%20i'm%20siddhi%20%E2%9C%A8&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=coding%2C%20researching%20and%20building%20cool%20things%20on%20the%20internet&descAlignY=58&descSize=16" width="100%" />
 </div>
 
 <div align="center">
   <a href="https://github.com/siddhi11i">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=620&lines=cs+undergrad+%F0%9F%92%BB+%7C+incoming+swe+intern+%40+hsbc+%F0%9F%8C%B8;exploring+indic+nlp%2C+gnns+%26+full-stack+systems+%E2%9C%A8;turning+caffeine+%26+datasets+into+working+apps+%F0%9F%8D%93" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=640&lines=cs+undergrad+%F0%9F%92%BB+%7C+incoming+swe+intern+%40+hsbc+%F0%9F%8C%B8;exploring+ai%2Fml%2C+cybersecurity+%26+autonomous+agents+%E2%9C%A8;turning+caffeine+%26+datasets+into+working+apps+%F0%9F%8D%93" alt="Typing SVG" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/siddhi-indapurkar-9776a1335">
+  <a href="https://www.linkedin.com/in/siddhi-indapurkar-9776a1335/">
     <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:siddhiindapurkar06@gmail.com">
@@ -21,10 +21,11 @@
 ---
 
 ### 🌸 a little bit about me
-- 🌷 **currently into:** low-resource Indic NLP, graph neural networks, and clean backend systems
-- 🍓 **building:** full-stack web apps, retrieval engines, and behavioral security experiments
+- 🌷 **exploring:** AI/ML research, cybersecurity & autonomous agents
+- 🍓 **building:** intelligent workflows, data pipelines, and clean web apps
+- 💼 **next up:** incoming SWE intern @ HSBC
 - ✨ **vibe:** lowercase commits, neat UIs, and way too many browser tabs
-- 💌 **reach me:** [siddhiindapurkar06@gmail.com](mailto:siddhiindapurkar06@gmail.com)
+- 💌 **say hi:** [siddhiindapurkar06@gmail.com](mailto:siddhiindapurkar06@gmail.com)
 
 ---
 
@@ -32,8 +33,8 @@
 
 **languages**
 <p>
-  <img src="https://img.shields.io/badge/Python-FF69B4?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-FF85A2?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-FF69B4?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-FF85A2?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-F472B6?style=flat-square&logo=c%2B%2B&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-EC4899?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-FFB6C1?style=flat-square&logo=javascript&logoColor=2D1B2E" />
