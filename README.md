@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://github.com/siddhi11i">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=640&lines=cs+undergrad+%F0%9F%92%BB+%7C+incoming+swe+intern+%40+hsbc+%F0%9F%8C%B8;exploring+ai%2Fml%2C+cybersecurity+%26+autonomous+agents+%E2%9C%A8;turning+caffeine+%26+datasets+into+working+apps+%F0%9F%8D%93" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=FF69B4&center=true&vCenter=true&width=640&lines=it+undergrad+%F0%9F%92%BB+%7C+incoming+swe+intern+%40+hsbc+%F0%9F%8C%B8;exploring+ai%2Fml%2C+agentic+systems+%26+cybersecurity+%E2%9C%A8;turning+caffeine+%26+datasets+into+working+apps+%F0%9F%8D%93" alt="Typing SVG" />
   </a>
 </div>
 
@@ -21,8 +21,8 @@
 ---
 
 ### 🌸 a little bit about me
-- 🌷 **exploring:** AI/ML research, cybersecurity & autonomous agents
-- 🍓 **building:** intelligent workflows, data pipelines, and clean web apps
+- 🌷 **exploring:** artificial intelligence, machine learning, agentic AI, cybersecurity, reasoning & interpretability, multimodal world models & systems ML
+- 🍓 **building:** full-stack web apps, retrieval engines, and data pipelines
 - 💼 **next up:** incoming SWE intern @ HSBC
 - ✨ **vibe:** lowercase commits, neat UIs, and way too many browser tabs
 - 💌 **say hi:** [siddhiindapurkar06@gmail.com](mailto:siddhiindapurkar06@gmail.com)
